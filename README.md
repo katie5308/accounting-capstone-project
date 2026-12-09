@@ -1,3 +1,6 @@
+## Project Presentation
+
+Watch My Capstone Presentation  https://youtu.be/rbjmMWFQG-g?is=WxBybETcjJjdE5lv
 
 # Accounting Capstone Project
 
@@ -30,3 +33,6 @@ The dataset contains invoice information, including departments, invoice dates, 
 
 ## AI Disclosure
 AI assistance was used for Python coding guidance and troubleshooting. Analysis decisions and interpretation of results are my own.
+
+
+
